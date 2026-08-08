@@ -6,6 +6,32 @@
   <title>第9章 復活のイエスの顕現とペトロ</title>
   <link rel="stylesheet" href="../css/style.css">
   <style>
+/* ページネーションボタンのレイアウト崩れ修正 */
+  .pagination-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 30px 0;
+    }
+
+    .page-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      text-decoration: none;
+      writing-mode: horizontal-tb; /* 縦書きを確実に解除 */
+      box-sizing: border-box;
+    }
+
+    /* アイコンの大きさが崩れて横ずれする場合の調整 */
+    .page-btn .icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
 
     .badge {
       display: inline-block;
