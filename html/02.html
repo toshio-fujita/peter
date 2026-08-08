@@ -167,13 +167,19 @@
 </div>
 
 <div class="pagination-container">
-  <!-- 戻る：左側（JavaScriptでブラウザバック） -->
+  <!-- 左側：戻るボタン -->
   <button class="page-btn page-btn-prev" onclick="history.back()">
     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
     <span>戻る</span>
   </button>
   
-  <!-- 次へ：右側（ページごとに異なるリンク先を直接記述） -->
+  <!-- 中央：目次ボタン -->
+  <a href="../mokuji.html" class="page-btn page-btn-index">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+    <span>目次</span>
+  </a>
+
+  <!-- 右側：次へボタン -->
   <a href="03.html" class="page-btn page-btn-next">
     <span>次へ</span>
     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
