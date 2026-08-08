@@ -6,6 +6,25 @@
   <title>第11章 聖霊降臨とペトロの説教 - 教会の誕生と、恐れから大胆への転換 -</title>
   <link rel="stylesheet" href="../css/style.css">
   <style>
+    /* ページネーションボタンのレイアウト崩れ修正 */
+  .pagination-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 30px 0;
+  }
+
+  .page-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 16px;
+    text-decoration: none;
+    writing-mode: horizontal-tb !important; /* 強制的に横書きにする */
+    flex-direction: row !important; /* 強制的に横並びにする */
+    white-space: nowrap; /* 文字の勝手な改行を防ぐ */
+  }
     .badge {
       display: inline-block;
       padding: 2px 10px;
